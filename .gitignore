@@ -4,6 +4,12 @@ output
 build
 data
 tests
+!/tests/
+/tests/*
+!/tests/draw_mask.py
+!/tests/color_mask_gaussians.py
+!/tests/project_mask_pixels.py
+!/tests/paint_mask_surface.py
 *.ply
 **/PKG-INFO
 # submodules
